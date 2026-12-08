@@ -122,6 +122,7 @@ Claude Code has revolutionized AI-assisted development through its extensible ar
 | [**cc-marketplace-boilerplate**](https://github.com/halans/cc-marketplace-boilerplate) | [@halans](https://github.com/halans) | 📋 Marketplace starter template | Template | Nov 2024 |
 | [**awesome-claude-code**](https://github.com/hesreallyhim/awesome-claude-code) | [@hesreallyhim](https://github.com/hesreallyhim) | 📚 Curated commands & workflows | Curated | Nov 2024 |
 | [**hugoduncan/marketplace**](https://github.com/hugoduncan/claude-marketplace) | [@hugoduncan](https://github.com/hugoduncan) | 🛠️ Custom plugins collection | Custom | Nov 2024 |
+| [**IMBAwallet/agent-mcp**](https://github.com/IMBAwallet/agent-mcp) | [@IMBAwallet](https://github.com/IMBAwallet) | 💳 Prepaid AI agent commerce: virtual Visa/Mastercard, travel eSIMs & gift cards (Ed25519 MCP + skill) | 1 plugin, 1 skill, 2 MCPs | Dec 2026 |
 
 ### 📊 Marketplace Comparison
 
