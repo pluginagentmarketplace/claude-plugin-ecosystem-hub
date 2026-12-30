@@ -364,6 +364,7 @@ mkdir -p .claude/skills
 - 🏛️ [**MCP joins AAIF**](http://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/) - Linux Foundation announcement
 - 🔄 [**MCP Spec Updates (June 2025)**](https://auth0.com/blog/mcp-specs-update-all-about-auth/) - Authentication updates
 - 📝 [**MCP Examples**](https://modelcontextprotocol.io/examples)
+- 🔎 [**Altworthy MCP examples**](https://github.com/robertkeus/altworthy-mcp) - Compare software alternatives and verify ownership with dated sources
 - 🔐 [**MCP Security Research**](https://arxiv.org/pdf/2503.23278) - Academic paper on MCP security
 - 🐙 [**MCP Security GitHub**](https://github.com/security-pride/MCP_Landscape) - Security case studies
 - 🐳 [**Docker MCP Toolkit**](https://www.docker.com/blog/connect-mcp-servers-to-claude-desktop-with-mcp-toolkit/)
